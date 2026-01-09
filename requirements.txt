@@ -1,0 +1,7 @@
+flask==2.3.3
+flask-socketio==5.3.6
+python-socketio[client]==5.10.0
+opencv-contrib-python
+numpy
+pyserial
+keyboard
